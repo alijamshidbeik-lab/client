@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "${modid}",
+    "name": "NovaClient",
+    "description": "Free Bedwars HUD client",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "NovaClient"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
